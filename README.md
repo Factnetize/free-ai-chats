@@ -20,6 +20,7 @@ Why this order and how to save tokens: https://factnetize.com/2026/11/28/how-to-
 | 9 | [Venice](https://venice.ai/chat) | Free tier with daily limits; not verified | not verified |
 | 10 | [Qwen](https://chat.qwen.ai) | Free web chat; limits not published | not verified |
 | 11 | [MiniMax](https://agent.minimax.io) | Free web chat; limits not published | not verified |
+| 12 | [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up | official |
 
 ## Free API keys (for agents such as OpenCode or Hermes)
 | Provider | Free limit (April 2026 comparison, verify) |
